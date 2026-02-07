@@ -1,0 +1,4 @@
+wxwidgets
+git+https://github.com/andreamerello/infiray_irg.git
+opencv-python
+Pillow
